@@ -60,29 +60,27 @@
   <header>
     <p>WHAT TO EAT</p>
     <h1>Chính sách quyền riêng tư</h1>
-    <div class="date">Cập nhật lần cuối: 12 tháng 12, 2026</div>
+    <div class="date">Cập nhật lần cuối: 19 tháng 12, 2026</div>
   </header>
 
   <main>
-    <p>Chính sách này giải thích cách ứng dụng <strong>What To Eat</strong> ("Ứng dụng") xử lý thông tin khi bạn sử dụng ứng dụng. Ứng dụng không yêu cầu tạo tài khoản hoặc đăng nhập.</p>
+    <p>Chính sách này giải thích cách ứng dụng <strong>What To Eat</strong> ("Ứng dụng") xử lý thông tin khi bạn sử dụng ứng dụng. Ứng dụng yêu cầu đăng nhập bằng tài khoản Google.</p>
 
-    <div class="notice"><strong>Điểm chính:</strong> thông tin hồ sơ và hoạt động bạn tự lưu trong ứng dụng được giữ trên thiết bị. Ứng dụng không gửi những dữ liệu đó lên máy chủ của chúng tôi.</div>
+    <div class="notice"><strong>Điểm chính:</strong> chúng tôi chỉ dùng tài khoản của bạn để lưu và đồng bộ dữ liệu trong ứng dụng (sở thích, món yêu thích, thực đơn, điểm CP, gói đang dùng). Chúng tôi không bán dữ liệu cá nhân và không dùng dữ liệu này để theo dõi bạn ngoài ứng dụng.</div>
 
-    <h2>1. Thông tin được lưu trên thiết bị</h2>
-    <p>Tên hiển thị, sở thích, món yêu thích, thực đơn, danh sách đi chợ, lịch sử món đã nấu, tùy chọn của ứng dụng và một số trạng thái tính năng (chẳng hạn thời gian tắt quảng cáo hoặc mở bộ sưu tập) được lưu trong cơ sở dữ liệu mã hóa trên thiết bị của bạn. Chúng tôi không nhận các dữ liệu này qua máy chủ.</p>
-    <p>Thông tin trên thiết bị có thể bị mất khi bạn xóa dữ liệu ứng dụng, gỡ ứng dụng hoặc thiết bị bị hỏng. Ứng dụng hiện không cung cấp đồng bộ các thông tin cá nhân này giữa nhiều thiết bị.</p>
+    <h2>1. Tài khoản và dữ liệu của bạn</h2>
+    <p>Khi đăng nhập bằng Google, chúng tôi nhận <strong>tên hiển thị, địa chỉ email và mã tài khoản</strong> do Firebase Authentication cấp. Chúng tôi không nhận mật khẩu Google của bạn.</p>
+    <p>Tên hiển thị, sở thích, món yêu thích, thực đơn, danh sách đi chợ, lịch sử món đã nấu, điểm CP, gói đang dùng, hồ sơ gia đình và một số trạng thái tính năng được lưu trong cơ sở dữ liệu mã hóa trên thiết bị và <strong>đồng bộ lên Google Firebase (Cloud Firestore)</strong> theo tài khoản của bạn, để bạn có lại dữ liệu khi đổi máy. Chỉ tài khoản của bạn đọc và ghi được dữ liệu này. Dữ liệu đồng bộ được lưu cho đến khi bạn xóa tài khoản.</p>
 
     <h2>2. Tải công thức và cấu hình từ máy chủ</h2>
     <p>Ứng dụng kết nối Google Firebase/Cloud Firestore để tải công thức, nguyên liệu, danh mục và cấu hình vận hành như cài đặt quảng cáo. Các yêu cầu này có thể cung cấp cho Google địa chỉ IP, thông tin kỹ thuật về thiết bị/ứng dụng và mã nhận dạng dịch vụ cần thiết để kết nối. Dữ liệu hồ sơ, món yêu thích, thực đơn, danh sách đi chợ và lịch sử trên thiết bị không được gửi kèm yêu cầu tải nội dung.</p>
     <p>Ảnh món ăn có thể được tải từ máy chủ lưu trữ bên thứ ba. Khi thiết bị yêu cầu ảnh, nhà cung cấp máy chủ đó có thể nhận địa chỉ IP và thông tin kỹ thuật cần thiết để gửi ảnh.</p>
 
-    <h2>3. Số liệu sử dụng</h2>
-    <p>Google Analytics for Firebase chỉ được bật khi bạn cho phép mục <strong>“Gửi số liệu ẩn danh”</strong> trong phần Cá nhân; thiết lập mặc định là tắt. Nếu bật, ứng dụng có thể gửi sự kiện sử dụng tính năng, ví dụ mở ứng dụng, xem/lưu/nấu món, dùng vòng quay, lập thực đơn hoặc tạo danh sách đi chợ. Sự kiện có thể kèm thông tin thiết bị/ứng dụng, mã nhận dạng cài đặt và thông tin khu vực ước lượng từ địa chỉ IP. Ứng dụng không chủ động gửi tên hiển thị của bạn trong các sự kiện này.</p>
-    <p>Bạn có thể tắt tùy chọn này bất cứ lúc nào trong phần Cá nhân. Việc tắt ngăn gửi dữ liệu phân tích trong tương lai; không thu hồi được dữ liệu Google đã nhận trước đó.</p>
+    <h2>3. Số liệu sử dụng và báo cáo lỗi</h2>
+    <p>Ứng dụng <strong>không bật</strong> Google Analytics for Firebase và Firebase Crashlytics, nên không gửi số liệu sử dụng hay báo cáo lỗi về cho chúng tôi.</p>
 
-    <h2>4. Báo cáo lỗi</h2>
-    <p>Firebase Crashlytics chỉ thu thập báo cáo lỗi khi bạn bật mục <strong>“Gửi báo cáo lỗi”</strong> trong phần Cá nhân; mặc định tắt. Báo cáo có thể bao gồm nội dung và vị trí lỗi trong mã, loại thiết bị, phiên bản hệ điều hành/ứng dụng và mã nhận dạng cài đặt. Theo thông tin được công bố trong ứng dụng, báo cáo lỗi được Google lưu trong tối đa 90 ngày rồi xóa dần.</p>
-    <p>Bạn có thể tắt tùy chọn này bất cứ lúc nào. Việc tắt ngăn gửi báo cáo trong tương lai, nhưng không xóa báo cáo đã gửi cho Google.</p>
+    <h2>4. Gói trả phí và thanh toán</h2>
+    <p>Gói Basic, Plus và VIP là gói đăng ký trả phí, bán qua <strong>Google Play</strong> và được quản lý bởi <strong>RevenueCat</strong>. Chúng tôi gửi mã tài khoản của bạn cho RevenueCat để biết gói bạn đang dùng; RevenueCat nhận thêm thông tin giao dịch đăng ký từ Google Play. Thông tin thẻ và thanh toán do Google Play xử lý, chúng tôi không nhận hay lưu. Gói đăng ký tự gia hạn cho đến khi bạn hủy trong Google Play.</p>
 
     <h2>5. Quảng cáo và lựa chọn đồng ý</h2>
     <p>Ứng dụng sử dụng Google AdMob để hiển thị quảng cáo biểu ngữ, quảng cáo gốc, quảng cáo xen kẽ, quảng cáo có thưởng và quảng cáo mở ứng dụng. Google và các đối tác quảng cáo có thể xử lý mã quảng cáo của thiết bị, địa chỉ IP, thông tin thiết bị, dữ liệu tương tác với quảng cáo và thông tin cần thiết khác để phân phối, đo lường, chống gian lận hoặc cá nhân hóa quảng cáo theo lựa chọn và cài đặt hiện hành.</p>
@@ -95,29 +93,37 @@
 
     <h2>7. Lý do và cơ sở xử lý</h2>
     <ul>
-      <li>Lưu lựa chọn và dữ liệu bạn tạo để cung cấp chức năng của ứng dụng ngay trên thiết bị.</li>
+      <li>Xác thực tài khoản và lưu, đồng bộ dữ liệu bạn tạo để cung cấp chức năng của ứng dụng.</li>
       <li>Kết nối máy chủ để tải nội dung và cấu hình mới nhất.</li>
-      <li>Gửi phân tích và báo cáo lỗi khi bạn bật các tùy chọn tương ứng.</li>
-      <li>Phân phối quảng cáo và tuân thủ lựa chọn đồng ý theo khu vực pháp lý áp dụng.</li>
+      <li>Xác nhận gói đăng ký bạn đã mua và mở các tính năng tương ứng.</li>
+      <li>Phân phối quảng cáo (với gói Miễn phí) và tuân thủ lựa chọn đồng ý theo khu vực pháp lý áp dụng.</li>
       <li>Lên lịch thông báo khi bạn sử dụng lời nhắc hoặc hẹn giờ.</li>
     </ul>
 
     <h2>8. Chia sẻ và nhà cung cấp dịch vụ</h2>
-    <p>Chúng tôi không bán dữ liệu cá nhân. Dữ liệu mạng cần thiết có thể được xử lý bởi các nhà cung cấp sau để vận hành dịch vụ:</p>
+    <p>Chúng tôi không bán dữ liệu cá nhân. Dữ liệu cần thiết có thể được xử lý bởi các nhà cung cấp sau để vận hành dịch vụ:</p>
     <ul>
-      <li><strong>Google Firebase</strong> (Cloud Firestore, Analytics, Crashlytics và Remote Config) để tải nội dung/cấu hình và cung cấp các tính năng phân tích hoặc báo cáo lỗi mà bạn đã cho phép.</li>
+      <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Remote Config) để đăng nhập, đồng bộ dữ liệu và tải nội dung/cấu hình.</li>
+      <li><strong>RevenueCat</strong> để quản lý gói đăng ký (nhận mã tài khoản và thông tin giao dịch).</li>
+      <li><strong>Google Play</strong> để phân phối ứng dụng và xử lý thanh toán gói đăng ký.</li>
       <li><strong>Google AdMob và Google UMP</strong> để hiển thị quảng cáo và quản lý lựa chọn đồng ý quảng cáo.</li>
       <li><strong>Nhà cung cấp lưu trữ ảnh</strong> để gửi ảnh món ăn được ứng dụng yêu cầu.</li>
-      <li><strong>Google Play hoặc Apple App Store</strong> để phân phối ứng dụng; việc mua, tải và cập nhật ứng dụng tuân theo chính sách riêng của cửa hàng.</li>
     </ul>
     <p>Các nhà cung cấp này xử lý thông tin theo điều khoản và chính sách quyền riêng tư riêng của họ. Dữ liệu có thể được xử lý tại quốc gia khác với nơi bạn sinh sống, theo hạ tầng của nhà cung cấp.</p>
 
-    <h2>9. Lưu giữ và xóa dữ liệu</h2>
-    <p>Dữ liệu lưu cục bộ được giữ trên thiết bị cho đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ ứng dụng. Trong phần Cá nhân, chức năng <strong>“Xóa dữ liệu cá nhân”</strong> xóa dữ liệu cục bộ do ứng dụng quản lý và tắt gửi phân tích/báo cáo lỗi.</p>
-    <p>Ứng dụng không có tài khoản người dùng và không giữ hồ sơ cá nhân của bạn trên máy chủ, vì vậy hiện không có tài khoản trực tuyến cần yêu cầu xóa. Thao tác xóa dữ liệu cục bộ không thể xóa dữ liệu đã được Google hoặc nhà cung cấp khác nhận trước đó; việc lưu/xóa dữ liệu đó tuân theo chính sách và thời hạn của từng nhà cung cấp.</p>
+    <h2 id="xoa-tai-khoan">9. Lưu giữ, xóa dữ liệu và xóa tài khoản</h2>
+    <p>Dữ liệu trên thiết bị được giữ cho đến khi bạn xóa dữ liệu ứng dụng hoặc gỡ ứng dụng. Dữ liệu đồng bộ được giữ cho đến khi bạn xóa tài khoản.</p>
+    <p><strong>Cách xóa tài khoản What To Eat và dữ liệu liên quan:</strong></p>
+    <ol>
+      <li>Mở ứng dụng What To Eat, vào tab <strong>Cá nhân</strong> rồi chọn <strong>Cài đặt</strong>.</li>
+      <li>Chọn <strong>“Xóa tài khoản”</strong> và xác nhận.</li>
+    </ol>
+    <p>Khi xóa tài khoản, chúng tôi xóa tài khoản đăng nhập và toàn bộ dữ liệu đồng bộ của bạn trên máy chủ (hồ sơ, sở thích, món yêu thích, thực đơn, danh sách đi chợ, lịch sử nấu, điểm CP, hồ sơ gia đình), cùng dữ liệu trên thiết bị. Chức năng <strong>“Xóa dữ liệu cá nhân”</strong> trong Cài đặt chỉ xóa dữ liệu trên thiết bị.</p>
+    <p>Nếu không thể mở ứng dụng, bạn gửi yêu cầu xóa tài khoản kèm email đăng nhập tới <a href="mailto:ba8865115@gmail.com">ba8865115@gmail.com</a>; chúng tôi xử lý trong vòng 30 ngày.</p>
+    <p><strong>Lưu ý:</strong> xóa tài khoản không tự hủy gói đăng ký; hãy hủy gói trong Google Play. Dữ liệu giao dịch do Google Play lưu theo yêu cầu pháp lý, dữ liệu RevenueCat được xóa theo yêu cầu của chúng tôi, và dữ liệu đã gửi tới Google hoặc nhà cung cấp khác (như nhật ký kỹ thuật, dữ liệu quảng cáo) do họ lưu theo thời hạn của từng dịch vụ.</p>
 
     <h2>10. Trẻ em</h2>
-    <p>Ứng dụng không yêu cầu người dùng cung cấp ngày sinh hoặc thông tin nhận dạng cá nhân để sử dụng. Người giám hộ vui lòng liên hệ với chúng tôi nếu có quan ngại về thông tin của trẻ em được xử lý thông qua ứng dụng hoặc nhà cung cấp dịch vụ.</p>
+    <p>Ứng dụng không hỏi ngày sinh và chỉ dùng thông tin tài khoản Google để đăng nhập. Người giám hộ vui lòng liên hệ với chúng tôi nếu có quan ngại về thông tin của trẻ em được xử lý thông qua ứng dụng hoặc nhà cung cấp dịch vụ.</p>
 
     <h2>11. Bảo mật</h2>
     <p>Dữ liệu do ứng dụng lưu được đặt trong cơ sở dữ liệu mã hóa trên thiết bị. Kết nối đến các dịch vụ trực tuyến dựa trên cơ chế bảo mật của nền tảng và nhà cung cấp tương ứng. Không có phương thức truyền hoặc lưu trữ điện tử nào bảo đảm an toàn tuyệt đối.</p>
@@ -125,6 +131,7 @@
     <h2>12. Quyền riêng tư của bên thứ ba</h2>
     <ul>
       <li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a></li>
+      <li><a href="https://www.revenuecat.com/privacy" rel="noopener noreferrer">Chính sách quyền riêng tư của RevenueCat</a></li>
       <li><a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Quyền riêng tư và bảo mật của Firebase</a></li>
     </ul>
 
@@ -133,7 +140,7 @@
 
     <h2>14. Liên hệ</h2>
     <p>Nếu bạn có câu hỏi hoặc yêu cầu liên quan đến quyền riêng tư, liên hệ nhà phát triển What To Eat tại: <a href="mailto:ba8865115@gmail.com">ba8865115@gmail.com</a>.</p>
-  </main> 
+  </main>
   <footer>© 2026 What To Eat</footer>
 </body>
 </html>
